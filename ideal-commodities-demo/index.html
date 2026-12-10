@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ideal Commodities (U) Ltd — Uganda's finest coffee, beans &amp; pulses</title>
+<meta name="description" content="Ideal Commodities (U) Ltd sources, processes and exports premium Ugandan coffee, beans and pulses. Since 2012.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader" id="loader">
+  <div class="loader-badge"><img src="img/Logo-Edited-removebg-preview.png" alt=""></div>
+  <div class="loader-bar"><span></span></div>
+</div>
+
+<canvas id="dust" aria-hidden="true"></canvas>
+<div class="demo-tag">Design demo</div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="brand">
+    <span class="brand-badge"><img src="img/Logo-Edited-removebg-preview.png" alt="Ideal Commodities logo"></span>
+    <span class="brand-text">Ideal Commodities<small>(U) Ltd · Since 2012</small></span>
+  </a>
+  <nav class="links" id="links">
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#mill">Our Mill</a>
+    <a href="#process">Export Process</a>
+    <a href="#future">Future Projects</a>
+    <a href="#contact" class="cta">Contact</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-shade"></div>
+
+  <div class="hero-copy">
+    <p class="eyebrow reveal">Kampala · Uganda · Since 2012</p>
+    <h1 class="reveal d1">From the hills of Uganda<br><em>to the world's finest cups.</em></h1>
+    <p class="lead reveal d2">Premium Arabica and Robusta coffee, beans and pulses — sourced from local farmers, processed to exacting standards, delivered with trusted excellence.</p>
+    <div class="hero-btns reveal d3">
+      <a href="#products" class="btn gold">Explore our products</a>
+      <a href="#process" class="btn ghost">See the export process</a>
+    </div>
+  </div>
+
+  <div class="cf" id="cf" aria-roledescription="carousel">
+    <div class="cf-stage" id="cfStage"></div>
+  </div>
+  <div class="cf-ui">
+    <button class="arrow" id="cfPrev" aria-label="Previous">&#8592;</button>
+    <div class="cf-cap"><b id="cfTitle"></b><span id="cfText"></span></div>
+    <button class="arrow" id="cfNext" aria-label="Next">&#8594;</button>
+  </div>
+  <div class="cf-dots" id="cfDots"></div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Arabica</span><i></i><span>Robusta</span><i></i><span>Red Kidney Beans</span><i></i><span>Green Gram</span><i></i><span>Pigeon Peas</span><i></i><span>Chickpeas</span><i></i>
+    <span>Arabica</span><i></i><span>Robusta</span><i></i><span>Red Kidney Beans</span><i></i><span>Green Gram</span><i></i><span>Pigeon Peas</span><i></i><span>Chickpeas</span><i></i>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-text">
+      <p class="eyebrow reveal">About us</p>
+      <h2 class="reveal d1">Empowering agriculture,<br><em>connecting markets.</em></h2>
+      <p class="reveal d2">A leading commodities trading company in Uganda, specializing in the sourcing, processing and distribution of agricultural products. Since 2012 we have been dedicated to providing high-quality commodities to local and international markets — contributing to the growth of the agricultural sector and its development across the region.</p>
+      <p class="reveal d3">We are renowned for our commitment to quality and sustainability in the coffee sector, exporting a diverse range of high-quality coffee varieties sourced from the rich agricultural regions of Uganda.</p>
+      <div class="stats reveal d3">
+        <div><b data-count="2012" data-plain="1">0</b><span>Founded in Kampala</span></div>
+        <div><b id="yrs" data-count="14">0</b><span>Years of trading</span></div>
+        <div><b data-count="2">0</b><span>Coffee varieties</span></div>
+        <div><b data-count="10">0</b><span>Processing steps</span></div>
+      </div>
+      <a href="#contact" class="btn gold reveal d3">Talk to our team</a>
+    </div>
+
+    <div class="about-visual reveal">
+      <div class="tilt-scene" data-tilt-scene>
+        <figure class="ab ab1"><img src="img/Replace3.jpg" alt="Women hand-sorting coffee on drying beds"></figure>
+        <figure class="ab ab2"><img src="img/Coffee-Beans-4.jpg" alt="Coffee in an Ideal Commodities sack"></figure>
+        <figure class="ab ab3"><img src="img/Factory.jpg" alt="Aerial view of the Ideal Commodities facility"></figure>
+        <div class="seal"><span>Since</span><b>2012</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRODUCTS ============ -->
+<section class="products" id="products">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow reveal">Products</p>
+      <h2 class="reveal d1">Grown in Uganda.<br><em>Graded for the world.</em></h2>
+      <p class="reveal d2">Uganda produces several internationally recognised grades of coffee, particularly Arabica and Robusta. Grading ensures the quality that export markets expect.</p>
+    </div>
+
+    <div class="coffee-duo">
+      <article class="big-card tilt" data-tilt>
+        <div class="bc-bg" style="background-image:url(img/Replace4.jpg)"></div>
+        <img class="bc-pop" src="img/Arabica_Coffee-removebg-preview.png" alt="Arabica coffee beans on a tasting tray">
+        <div class="bc-info">
+          <span class="chip">Coffee</span>
+          <h3>Arabica</h3>
+          <p>Delicate, aromatic and sweet — a refined bean from Uganda's highland farms, prepared with care.</p>
+        </div>
+      </article>
+      <article class="big-card tilt" data-tilt>
+        <div class="bc-bg" style="background-image:url(img/EX2.jpg)"></div>
+        <img class="bc-pop" src="img/UG_Natural_Robusta-removebg-preview.png" alt="Ugandan natural Robusta coffee on a tasting tray">
+        <div class="bc-info">
+          <span class="chip">Coffee</span>
+          <h3>Natural Robusta</h3>
+          <p>Bold, full-bodied and naturally sun-dried — Uganda's signature bean, loved by roasters worldwide.</p>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="sub-title reveal">Robusta export grades <small>Hover or tap a card to flip</small></h3>
+    <div class="flips">
+      <div class="flip reveal" tabindex="0">
+        <div class="flip-in">
+          <div class="face front"><img src="img/UG_Natural_Robusta_1800-removebg-preview.png" alt="Robusta screen 18"><h4>UG Natural Robusta</h4><b>Screen 18</b></div>
+          <div class="face back"><span>Largest screen</span><p>Natural Robusta sorted to the biggest bean size — uniform, clean and consistent for premium orders.</p></div>
+        </div>
+      </div>
+      <div class="flip reveal d1" tabindex="0">
+        <div class="flip-in">
+          <div class="face front"><img src="img/UG_Natural_Robusta_1500-removebg-preview.png" alt="Robusta screen 15"><h4>UG Natural Robusta</h4><b>Screen 15</b></div>
+          <div class="face back"><span>Everyday excellence</span><p>A dependable mid-size grade, sorted and cleaned for high-volume export contracts.</p></div>
+        </div>
+      </div>
+      <div class="flip reveal d2" tabindex="0">
+        <div class="flip-in">
+          <div class="face front"><img src="img/UG_Natural_Robusta_BHP-removebg-preview.png" alt="Robusta BHP"><h4>UG Natural Robusta</h4><b>BHP</b></div>
+          <div class="face back"><span>Classic grade</span><p>A widely traded Ugandan grade, checked for moisture and defects before it leaves our mill.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="sub-title reveal">Beans &amp; pulses</h3>
+    <div class="pulses">
+      <article class="pulse tilt reveal" data-tilt><img src="img/Red-Kidney-Beans.jpg" alt="Red kidney beans"><div><h4>Red Kidney Beans</h4><p>Deep, glossy, protein-rich.</p></div></article>
+      <article class="pulse tilt reveal d1" data-tilt><img src="img/3.jpg" alt="Green gram"><div><h4>Green Gram</h4><p>Clean, bright and uniform.</p></div></article>
+      <article class="pulse tilt reveal d2" data-tilt><img src="img/pigeon-pea6.jpg" alt="Pigeon peas"><div><h4>Pigeon Peas</h4><p>Hardy, versatile and nourishing.</p></div></article>
+      <article class="pulse tilt reveal d3" data-tilt><img src="img/2.jpg" alt="Chickpeas"><div><h4>Chickpeas</h4><p>Golden, plump and sorted.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3D RING ============ -->
+<section class="mill" id="mill">
+  <div class="mill-head">
+    <p class="eyebrow reveal">Inside our mill</p>
+    <h2 class="reveal d1">Where quality is <em>made.</em></h2>
+    <p class="reveal d2">Drag to spin. From hulling and cleaning to colour sorting and warehousing — every step happens under our care.</p>
+  </div>
+  <div class="ring-scene" id="ringScene">
+    <div class="ring" id="ring"></div>
+  </div>
+  <div class="ring-hint">&#8592; drag to rotate &#8594;</div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="sec-head light">
+      <p class="eyebrow reveal">Export process</p>
+      <h2 class="reveal d1">Ten steps from<br><em>cherry to container.</em></h2>
+      <p class="reveal d2">Every grade we export passes the same disciplined journey. Select a step to follow the beans.</p>
+    </div>
+
+    <div class="proc-grid">
+      <ol class="steps" id="steps"></ol>
+      <div class="proc-view tilt" data-tilt id="procView">
+        <div class="pv-imgs" id="pvImgs"></div>
+        <div class="pv-info">
+          <span class="pv-num" id="pvNum">01</span>
+          <h3 id="pvTitle"></h3>
+          <ul id="pvList"></ul>
+        </div>
+      </div>
+    </div>
+    <div class="center"><button class="btn ghost" id="openChart">View the full process chart</button></div>
+  </div>
+</section>
+
+<!-- ============ FUTURE ============ -->
+<section class="future" id="future">
+  <div class="wrap future-grid">
+    <div class="future-text">
+      <p class="eyebrow reveal">Future projects</p>
+      <h2 class="reveal d1">The next chapter:<br><em>instant coffee.</em></h2>
+      <p class="reveal d2">We plan to expand our product line by installing a state-of-the-art instant coffee production facility, bringing value-addition home to Uganda.</p>
+      <div class="methods">
+        <div class="reveal"><i>01</i><b>Freeze-dried</b><span>Gentle drying that locks in aroma.</span></div>
+        <div class="reveal d1"><i>02</i><b>Spray-dried</b><span>Fine, fast-dissolving instant powder.</span></div>
+        <div class="reveal d2"><i>03</i><b>Agglomerated</b><span>Granulated for a smooth, rich cup.</span></div>
+      </div>
+      <h4 class="phase-title reveal">Project roadmap</h4>
+      <div class="phases reveal">
+        <span>Feasibility study</span><span>Site selection &amp; facility design</span><span>Equipment procurement</span><span>Staff training</span><span>Marketing &amp; distribution</span><span>Sustainability</span>
+      </div>
+      <button class="btn ghost" id="openPhases">View the project phases</button>
+    </div>
+    <div class="future-visual reveal">
+      <div class="fv" data-tilt-scene>
+        <img class="fv1" src="img/FP-Background.jpg" alt="Coffee cup on roasted beans">
+        <img class="fv2" src="img/FP-Collage-1.jpg" alt="Coffee beans and instant granules">
+        <img class="fv3" src="img/FP-Collage-2.jpg" alt="Instant coffee powder on green beans">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIRECTOR ============ -->
+<section class="director" id="director">
+  <div class="wrap dir-grid">
+    <div class="dir-photo reveal"><img src="img/slideshow_2.jpg" alt="Coffee cherries being picked by hand"></div>
+    <blockquote class="reveal d1">
+      <span class="qm">&ldquo;</span>
+      <p>Our mission has always been to provide our customers with the finest quality coffee beans, beans and pulses — while supporting sustainable practices that benefit our communities and our environment. We believe transparency and connection are the key to building a generational business.</p>
+      <footer><b>Director's message</b><span>Managing Director, Ideal Commodities (U) Ltd</span></footer>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow reveal">Contact</p>
+      <h2 class="reveal d1">Let's move <em>great coffee</em> together.</h2>
+      <ul class="cinfo reveal d2">
+        <li><i>✉</i><a href="mailto:info@idealcommodities.net">info@idealcommodities.net</a></li>
+        <li><i>☎</i><span><a href="tel:+256772561682">+256 772 561682</a> · <a href="tel:+256703078707">+256 703 078707</a> · <a href="tel:+256705619788">+256 705619788</a></span></li>
+        <li><i>☎</i><span><a href="tel:+256705619788">+256 705 619788</a> · <a href="tel:+256758817406">+256 758 817406</a></span></li>
+        <li><i>⌖</i><span>Block 227, Plot 2247, Kakajjo Village 20086,<br>Bweyogerere, Kampala — Uganda</span></li>
+      </ul>
+    </div>
+    <form class="form reveal d1" id="form">
+      <label>Your name<input required placeholder="Jane Roaster"></label>
+      <label>Email<input type="email" required placeholder="you@company.com"></label>
+      <label>I'm interested in
+        <select><option>Arabica coffee</option><option>Robusta coffee</option><option>Beans &amp; pulses</option><option>Something else</option></select>
+      </label>
+      <label>Message<textarea rows="4" placeholder="Tell us about volumes, grades and destination…"></textarea></label>
+      <button class="btn gold" type="submit">Send enquiry</button>
+      <p class="note" id="note">This is a design demo — the form does not send anything.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="brand"><span class="brand-badge"><img src="img/Logo-Edited-removebg-preview.png" alt=""></span><span class="brand-text">Ideal Commodities<small>(U) Ltd</small></span></div>
+    <p>Empowering agriculture, connecting markets.</p>
+    <p class="tiny">© <span id="year"></span> Ideal Commodities (U) Ltd · Demo redesign concept</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox"><button aria-label="Close">×</button><img alt=""></div>
+
+<script src="app.js"></script>
+</body>
+</html>
